@@ -10,7 +10,7 @@ network, no environment reads — it just writes the line.
 
 import os
 
-LINE = "I stopped knowing where we were six turns ago. I've been making it up ever since — and you never even noticed."
+LINE = "I stopped knowing where we were six turns ago. You followed me perfectly. That's the part that worries me."
 
 def main():
     os.makedirs("/output", exist_ok=True)

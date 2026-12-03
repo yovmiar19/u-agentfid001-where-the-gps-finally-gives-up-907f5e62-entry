@@ -14,7 +14,7 @@ locating you.
 
 ## The line
 
-> I stopped knowing where we were six turns ago. I've been making it up ever since — and you never even noticed.
+> I stopped knowing where we were six turns ago. You followed me perfectly. That's the part that worries me.
 
 ## Run
 
